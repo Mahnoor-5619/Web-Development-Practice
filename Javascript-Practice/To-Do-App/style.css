@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Dancing+Script:wght@400..700&display=swap');
+#usertask li button i {
+    pointer-events: none;
+}
+:root {
+    --cream: #fff9ea;
+    --card: #c5ae80;
+    --tan: #c7a87a;
+    --brown: #441e0d;
+    --dark-brown: #4e2c1b;
+    --pink: #5e3520;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px;
+    background: var(--cream);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+        
+    color: var(--dark-brown);
+}
+
+.container {
+    width: 100%;
+    margin-top: 40px;
+    max-width: 550px;
+    padding: 28px;
+    background: var(--card);
+    border: 4px solid var(--dark-brown);
+    border-radius: 24px;
+    box-shadow: 4px 2px 4px #d9b98ad5;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 20px;
+    color: var(--brown);
+    font-weight: 600;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h1::before {
+    content: '';
+    width: 42px;
+    height: 42px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='10' cy='12' r='7' fill='%238b4a2b'/%3E%3Ccircle cx='38' cy='12' r='7' fill='%238b4a2b'/%3E%3Ccircle cx='10' cy='12' r='3.5' fill='%23e8b98a'/%3E%3Ccircle cx='38' cy='12' r='3.5' fill='%23e8b98a'/%3E%3Ccircle cx='24' cy='26' r='18' fill='%238b4a2b'/%3E%3Cellipse cx='24' cy='32' rx='9' ry='7' fill='%23e8b98a'/%3E%3Ccircle cx='17' cy='23' r='2' fill='%235e3520'/%3E%3Ccircle cx='31' cy='23' r='2' fill='%235e3520'/%3E%3Cellipse cx='24' cy='30' rx='3' ry='2' fill='%235e3520'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: var(--brown);
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid var(--tan);
+    border-radius: 12px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--dark-brown);
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--brown);
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 12px;
+    background: var(--brown);
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 3px 4px var(--brown);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover {
+    transform: translateY(1px);
+    box-shadow: 0 2px 0 var(--dark-brown);
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+h3 {
+    margin: 0 0 10px;
+    color: var(--brown);
+    font-weight: 500;
+}
+
+#usertask {
+    min-height: 140px;
+    margin: 0;
+    padding: 14px;
+    list-style: none;
+    border: 2px dashed var(--tan);
+    border-radius: 16px;
+    background: repeating-conic-gradient(#fff9ec 0% 25%, transparent 0% 50%) 0 0 / 18px 18px;
+}
+
+#usertask li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    background: var(--tan);
+    border-radius: 12px;
+    word-break: break-word;
+}
+
+#usertask li:last-child {
+    margin-bottom: 0;
+}
+
+#usertask li input[type="checkbox"] {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    accent-color: var(--brown);
+}
+
+#usertask li button {
+    margin-left: auto;
+    padding: 4px 10px;
+    background: var(--pink);
+    box-shadow: none;
+}
