@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body class="app-container">
+    <h1 class="main-title"><i class="fa-solid fa-cat"></i> Expense Tracker</h1>
+
+    <label for="input1" class="input-label"><i class="fa-solid fa-tag"></i> Enter Your Category</label>
+    <input type="text" id="input1" class="cute-input" placeholder="e.g. Food, Dessert..."><br><br>
+    
+    <label for="input2" class="input-label"><i class="fa-solid fa-coins"></i> Enter Your Spending</label>
+    <input type="number" id="input2" class="cute-input" min="0" step="1" placeholder="e.g. 50">
+
+    <button id="btn" class="add-btn"><i class="fa-solid fa-plus"></i> Add</button>
+
+    <h3 class="section-title"><i class="fa-solid fa-receipt"></i> Spendings List</h3>
+    <ul id="listArea" class="spending-list"></ul>
+
+    <span id="totalSpending" class="total-badge">Total: </span>
+    <span id="urgent" class="urgent-badge"></span>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
