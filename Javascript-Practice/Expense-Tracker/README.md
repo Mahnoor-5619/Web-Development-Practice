@@ -32,6 +32,10 @@ An Expense Tracker that lets users record their spending by category, view their
 - Calculating totals dynamically.
 - Deleting items from an array and updating the UI.
 
+## Live Demo
+
+[View Expense Tracker](https://mahnoor-5619.github.io/Web-Development-Practice/Expense-Tracker/)
+
 ---
 
 *This project is part of my Web Development Practice as I continue learning and improving.*
