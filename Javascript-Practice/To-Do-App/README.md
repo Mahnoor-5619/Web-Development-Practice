@@ -31,7 +31,7 @@ While building this project, I practised:
 
 ## Live Demo
 
-[View To-Do App](https://mahnoor-5619.github.io/Web-Development-Practice/)
+[View To-Do App](https://mahnoor-5619.github.io/Web-Development-Practice/To-Do-App/)
 
 ## Running Locally
 
