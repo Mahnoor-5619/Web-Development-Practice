@@ -25,7 +25,7 @@ jobs:
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: Javascript-Practice/To-Do-App
+          path: Javascript-Practice
 
       - name: Deploy to GitHub Pages
         id: deployment
