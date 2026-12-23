@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="weather-shell">
+      <div class="top-banner">
+        <div class="banner-overlay">
+          <h1 class="app-title"><i class="fa-solid fa-cloud-sun"></i> Weather App</h1>
+          <p class="subtitle">
+            <i class="fa-solid fa-location-dot"></i> Live city sky &amp; weather
+          </p>
+        </div>
+      </div>
+
+      <div class="search-panel">
+        <label for="city" class="city-label">
+          <i class="fa-solid fa-city"></i> Enter City
+        </label>
+        <div class="input-row">
+          <input
+            type="text"
+            id="city"
+            name="city"
+            class="city-input"
+            placeholder="e.g. Lahore, Kharian..."
+            pattern="[A-Za-z ]"
+          />
+          <button id="btn" class="check-btn">
+            <i class="fa-solid fa-bolt"></i> Check Weather
+          </button>
+        </div>
+      </div>
+
+      <div id="weatherBox" class="weather-card"></div>
+      <div id="humidity" class="humidity-info"></div>
+      <div id="errorBox" class="error-msg"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
