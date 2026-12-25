@@ -22,6 +22,10 @@ A Weather App where users can search for a city and view its current temperature
 - CSS
 - JavaScript
 
+## Live Demo
+
+[View Weather App](https://mahnoor-5619.github.io/Web-Development-Practice/Weather-App/)
+
 ## What I Learned
 
 - Working with APIs to fetch weather data.
