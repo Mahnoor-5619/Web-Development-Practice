@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="form-title">Student Registration Form</h1>
+    <form id="regform" class="reg-form">
+      <div class="field-group">
+        <label for="name">Enter Your Name</label>
+        <input
+          type="text"
+          id="name"
+          name="studentName"
+          placeholder="e.g Mahnoor"
+          pattern="[A-Za-z ]{3,}"
+          title="Use at least 3 letters (A-Z only, no numbers)"
+          required
+        />
+        <span id="nameError" class="error-text"></span>
+      </div>
+
+      <div class="field-group">
+        <label for="email">Enter Your Email</label>
+        <input
+          type="email"
+          id="email"
+          name="studentEmail"
+          placeholder="student@example.com"
+          required
+        />
+        <span id="emailError" class="error-text"></span>
+      </div>
+
+      <div class="field-group">
+        <label for="password">Enter Your password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          minlength="8"
+          placeholder="At least 8 characters"
+          required
+        />
+      </div>
+
+      <div class="field-group">
+        <label for="conPassword">Confirm Your password</label>
+        <input
+          type="password"
+          id="conPassword"
+          name="conPassword"
+          minlength="8"
+          placeholder="Re-enter your password"
+          required
+        />
+        <span id="passwordError" class="error-text"></span>
+      </div>
+
+      <div class="field-group">
+        <label for="address">Enter Your Address</label>
+        <input
+          type="text"
+          id="address"
+          name="studentAddress"
+          placeholder="e.g Street 3, House Number 9"
+          required
+        />
+      </div>
+
+      <fieldset class="choice-box">
+        <legend>Select Your Gender</legend>
+
+        <div class="option-row">
+          <input
+            type="radio"
+            id="male"
+            name="studentGender"
+            value="male"
+            required
+          />
+          <label for="male">Male</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="radio"
+            id="female"
+            name="studentGender"
+            value="female"
+            required
+          />
+          <label for="female">Female</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="choice-box">
+        <legend>Choose Your Degree</legend>
+
+        <div class="option-row">
+          <input
+            type="radio"
+            id="bscs"
+            name="studentDegree"
+            value="bscs"
+            required
+          />
+          <label for="bscs">Computer Science (BSCS)</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="radio"
+            id="bba"
+            name="studentDegree"
+            value="bba"
+            required
+          />
+          <label for="bba">Business Administration (BBA)</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="radio"
+            id="llb"
+            name="studentDegree"
+            value="llb"
+            required
+          />
+          <label for="llb">Law (LLB)</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="radio"
+            id="mbbs"
+            name="studentDegree"
+            value="mbbs"
+            required
+          />
+          <label for="mbbs">Medicine / MBBS</label>
+        </div>
+      </fieldset>
+
+      <div class="field-group">
+        <label for="city">Select Your City</label>
+        <select name="city" id="city">
+          <option value="lalamusa">Lalamusa</option>
+          <option value="gujrat">Gujrat</option>
+          <option value="kharain">Kharain</option>
+          <option value="lahore">Lahore</option>
+        </select>
+      </div>
+
+      <fieldset class="choice-box">
+        <legend>Preferred Study Method</legend>
+
+        <div class="option-row">
+          <input
+            type="checkbox"
+            id="selfstudy"
+            name="method"
+            value="selfstudy"
+          />
+          <label for="selfstudy">Self Study</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="checkbox"
+            id="groupstudy"
+            name="method"
+            value="groupstudy"
+          />
+          <label for="groupstudy">Group Study</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="checkbox"
+            id="online"
+            name="method"
+            value="online"
+          />
+          <label for="online">Online Classes</label>
+        </div>
+
+        <div class="option-row">
+          <input
+            type="checkbox"
+            id="physical"
+            name="method"
+            value="physical"
+          />
+          <label for="physical">Physical Classes</label>
+        </div>
+
+        <span id="methodError" class="error-text"></span>
+      </fieldset>
+
+      <div class="field-group">
+        <label for="about">Write About You</label>
+        <textarea
+          name="about"
+          id="about"
+          placeholder="Hello, my name is..."
+          rows="6"
+          cols="44"
+        ></textarea>
+      </div>
+
+      <div class="submit-area">
+        <input type="submit" value="Register Student" class="submit-btn" />
+        <span id="submitStatus" class="status-text"></span>
+      </div>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
